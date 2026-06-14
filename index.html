@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartThemeToggle | Dark & Light Mode</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Header -->
+        <header class="hero">
+            <div class="logo-box">
+                <i class="fas fa-moon"></i>
+            </div>
+
+            <h1>SmartThemeToggle</h1>
+
+            <p>
+                Switch seamlessly between Light Mode and Dark Mode with
+                smooth animations and persistent preferences.
+            </p>
+        </header>
+
+        <!-- Theme Card -->
+        <section class="theme-card">
+
+            <div class="theme-info">
+
+                <h2 id="themeTitle">
+                    Dark Mode Enabled
+                </h2>
+
+                <p id="themeDescription">
+                    Elegant dark appearance for comfortable viewing and reduced eye strain.
+                </p>
+
+            </div>
+
+            <!-- Toggle Switch -->
+            <div class="toggle-wrapper">
+
+                <span class="mode-label">
+                    <i class="fas fa-sun"></i>
+                </span>
+
+                <label class="theme-switch">
+
+                    <input
+                        type="checkbox"
+                        id="themeToggle"
+                    >
+
+                    <span class="slider">
+                        <i class="fas fa-moon slider-icon"></i>
+                    </span>
+
+                </label>
+
+                <span class="mode-label">
+                    <i class="fas fa-moon"></i>
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- Features -->
+        <section class="features-section">
+
+            <div class="feature-card">
+                <i class="fas fa-moon"></i>
+                <h3>Dark Theme</h3>
+                <p>
+                    Modern dark interface with balanced contrast and premium styling.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fas fa-sun"></i>
+                <h3>Light Theme</h3>
+                <p>
+                    Clean bright layout optimized for readability and productivity.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fas fa-database"></i>
+                <h3>Local Storage</h3>
+                <p>
+                    Automatically remembers your preferred theme across visits.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Status Card -->
+        <section class="status-card">
+
+            <h3>Current Preference</h3>
+
+            <div class="status-badge" id="statusBadge">
+                🌙 Dark Mode
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>
+            © 2026 Rachit Sharma | All Rights Reserved
+        </p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
